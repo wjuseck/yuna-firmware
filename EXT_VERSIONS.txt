@@ -1,0 +1,5 @@
+hal 7e541d9
+cmsis_dev 81db1ec
+cmsis_core 01d1814
+tinyusb f652ab9
+daisysp a0494a3
